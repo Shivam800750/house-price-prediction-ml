@@ -89,6 +89,13 @@ python -m streamlit run app.py
 - Docker containerization
 - Cloud deployment
 
+## Live Application
+
+[Launch House Price Prediction App](https://shivam-house-price-prediction.streamlit.app/)
+
+The application is deployed on Streamlit Community Cloud
+and supports interactive machine learning inference.
+
 ## Author
 
 Shivam Kumar
