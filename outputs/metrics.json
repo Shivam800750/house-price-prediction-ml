@@ -1,0 +1,10 @@
+{
+    "model": "Simple Linear Regression",
+    "feature": "MedInc",
+    "training_samples": 16512,
+    "testing_samples": 4128,
+    "MAE_USD": 62990.86530093761,
+    "RMSE_USD": 84209.01241414454,
+    "Training_R2": 0.47699273458205227,
+    "Testing_R2": 0.45885918903846656
+}
